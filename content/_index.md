@@ -110,7 +110,11 @@ Unser kleines, aber feines <a href="images/Alpenblick_Flyer_Uebernachten_2022.jp
 
 
 ## Aktuelle Anlässe
+* Donnerstag, 24. Dezember 2026: Weihnachtsmenü
+<!-- :  <a href="images/Alpenblick_Flyer_Weihnachtsmenu.jpg" target="_blank"> Weihnachtsmenu</a> -->
 * Freitag, 25. Dezember 2026: <a href="images/Alpenblick_Flyer_Vollmond_Raclette_Plausch.jpg" target="_blank"> Vollmond Raclette</a>
+* Donnerstag, 31. Dezember 2026: Silvestermenü
+<!-- :  <a href="images/Alpenblick_Flyer_Silvestermenu.jpg" target="_blank"> Silvestermenu</a> -->
 * Freitag, 22. Januar 2027: <a href="images/Alpenblick_Flyer_Vollmond_Raclette_Plausch.jpg" target="_blank"> Vollmond Raclette</a>
 * Sonntag, 21. Februar 2027: <a href="images/Alpenblick_Flyer_Vollmond_Raclette_Plausch.jpg" target="_blank"> Vollmond Raclette</a>
 * Montag, 22. März 2027: <a href="images/Alpenblick_Flyer_Vollmond_Raclette_Plausch.jpg" target="_blank"> Vollmond Raclette</a>
